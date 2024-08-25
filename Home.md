@@ -10,7 +10,7 @@ multiNyx consists of several key modules, each responsible for different aspects
 [Argos](https://github.com/daedalusLAB/multiNyx/wiki/argos) is responsible for processing visual data, primarily focusing on human pose estimation. It leverages tools like OpenPose to analyze and extract meaningful information from video files.
 
 ### 2. Ecos (Prosody)
-Ecos handles prosody analysis, focusing on elements like intonation, stress, and rhythm in speech. This module utilizes PRAAT and other related tools to extract and analyze prosodic features from audio data.
+[Ecos](https://github.com/daedalusLAB/multiNyx/wiki/ecos) handles prosody analysis, focusing on elements like intonation, stress, and rhythm in speech. This module utilizes PRAAT and other related tools to extract and analyze prosodic features from audio data.
 
 ### 3. Apate (Text)
 Apate is the module for processing text data, including speech transcription and text analysis. This module uses Whisper and other NLP tools to transcribe spoken language and perform various text analysis tasks.
