@@ -7,7 +7,7 @@
 multiNyx consists of several key modules, each responsible for different aspects of the multimodal data generation process:
 
 ### 1. Argos (Vision)
-Argos is responsible for processing visual data, primarily focusing on human pose estimation. It leverages tools like OpenPose to analyze and extract meaningful information from video files.
+[Argos](https://github.com/daedalusLAB/multiNyx/wiki/argos) is responsible for processing visual data, primarily focusing on human pose estimation. It leverages tools like OpenPose to analyze and extract meaningful information from video files.
 
 ### 2. Ecos (Prosody)
 Ecos handles prosody analysis, focusing on elements like intonation, stress, and rhythm in speech. This module utilizes PRAAT and other related tools to extract and analyze prosodic features from audio data.
