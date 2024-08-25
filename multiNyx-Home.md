@@ -1,4 +1,4 @@
-# multiNyx Home
+# multiNyx 
 
 **multiNyx** is an open-source project developed at **DaedalusLAB** at the **University of Murcia**. This project aims to configure a server capable of generating multimodal datasets for research in communication, linguistics, and the humanities.
 
