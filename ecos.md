@@ -17,7 +17,7 @@
 
 ## Software and Tools
 
-- **[speech_analysis by RaulKite](https://github.com/RaulKite/speech_analysis)**:
+- **[speech_analysis]((https://github.com/daedalusLAB/speech_analysis)**:
   - This tool is at the core of **Ecos**'s ability to analyze speech. It provides the detailed breakdown of speech necessary for prosody analysis.
 
 - **`AFEES.R`**:
